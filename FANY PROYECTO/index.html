@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Fany</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="pinceles"></canvas>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="poemas.html">Poemas</a></li>
+      <li><a href="pensamientos.html">Pensamientos</a></li>
+      <li><a href="musica.html">Música</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>✨ Galería de Fany ✨</h1>
+    <p>Un espacio de arte, poesía y música</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Galería Artística</h2>
+      <div class="slider">
+        <div class="slides">
+          <img src="arte1.jpg" alt="Arte 1">
+          <img src="arte2.jpg" alt="Arte 2">
+          <img src="arte3.jpg" alt="Arte 3">
+          <img src="arte4.jpg" alt="Arte 4">
+        </div>
+        <button class="prev" onclick="moverSlide(-1)">❮</button>
+        <button class="next" onclick="moverSlide(1)">❯</button>
+      </div>
+      <button onclick="mostrarFrase()">💖 Sorpresa</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Con cariño, para ti Fany 💖</p>
+  </footer>
+</body>
+</html>
